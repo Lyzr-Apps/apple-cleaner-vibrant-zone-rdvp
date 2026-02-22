@@ -1,0 +1,62 @@
+{
+  "agent_name": "Media Analysis Agent",
+  "agent_id": "699aa72c07441b9b9ccdfd4a",
+  "description": "Analyzes photo/video library metadata (file sizes, formats, resolution, dates, duplicates) and generates prioritized compression recommendations with estimated space savings and suggested quality settings per file type",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "total_recoverable_space": "string",
+    "total_files_analyzed": "number",
+    "categories": [
+      {
+        "category_name": "string",
+        "file_count": "number",
+        "current_size": "string",
+        "estimated_savings": "string",
+        "recommended_quality": "string",
+        "priority": "string",
+        "files": [
+          {
+            "file_name": "string",
+            "file_type": "string",
+            "current_size": "string",
+            "projected_size": "string",
+            "savings": "string",
+            "quality_setting": "string"
+          }
+        ]
+      }
+    ],
+    "optimization_tips": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "total_recoverable_space": "Total estimated recoverable space (e.g., '2.4 GB')",
+    "total_files_analyzed": 0,
+    "categories": [
+      {
+        "category_name": "Category name (e.g., 'Large Videos', 'Old Photos', 'Duplicates')",
+        "file_count": 0,
+        "current_size": "Current total size of files in category",
+        "estimated_savings": "Estimated space savings for this category",
+        "recommended_quality": "Recommended compression quality setting",
+        "priority": "Priority level: high, medium, low",
+        "files": [
+          {
+            "file_name": "File name",
+            "file_type": "File type (photo/video/screenshot)",
+            "current_size": "Current file size",
+            "projected_size": "Projected size after compression",
+            "savings": "Estimated savings",
+            "quality_setting": "Recommended quality setting"
+          }
+        ]
+      }
+    ],
+    "optimization_tips": [
+      "sample string"
+    ]
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "agent_name": "Savings Report Agent",
+  "agent_id": "699aa72d475732710b060bdc",
+  "description": "Generates a human-readable summary report of compression results including total space saved, per-file breakdown, before/after comparisons, and further optimization tips like iCloud offloading",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "summary_headline": "string",
+    "total_space_saved": "string",
+    "total_files_compressed": "number",
+    "average_compression_ratio": "string",
+    "breakdown": [
+      {
+        "category": "string",
+        "files_compressed": "number",
+        "space_saved": "string",
+        "before_size": "string",
+        "after_size": "string"
+      }
+    ],
+    "top_savings": [
+      {
+        "file_name": "string",
+        "saved": "string",
+        "before": "string",
+        "after": "string"
+      }
+    ],
+    "quality_assessment": "string",
+    "further_tips": [
+      {
+        "tip_title": "string",
+        "tip_description": "string",
+        "potential_savings": "string"
+      }
+    ]
+  },
+  "example_response": {
+    "summary_headline": "A headline summarizing the compression results (e.g., 'You saved 1.8 GB!')",
+    "total_space_saved": "Total space saved (e.g., '1.8 GB')",
+    "total_files_compressed": 0,
+    "average_compression_ratio": "Average compression ratio (e.g., '42%')",
+    "breakdown": [
+      {
+        "category": "File category name",
+        "files_compressed": 0,
+        "space_saved": "Space saved in this category",
+        "before_size": "Total size before compression",
+        "after_size": "Total size after compression"
+      }
+    ],
+    "top_savings": [
+      {
+        "file_name": "File name",
+        "saved": "Amount saved",
+        "before": "Size before",
+        "after": "Size after"
+      }
+    ],
+    "quality_assessment": "Assessment of visual quality preservation",
+    "further_tips": [
+      {
+        "tip_title": "Short tip title",
+        "tip_description": "Detailed tip description",
+        "potential_savings": "Estimated additional savings from this tip"
+      }
+    ]
+  }
+}

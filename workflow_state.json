@@ -1,0 +1,14 @@
+{
+  "agents": {
+    "media_analysis_agent": {
+      "agent_id": "699aa72c07441b9b9ccdfd4a",
+      "name": "Media Analysis Agent",
+      "type": "independent"
+    },
+    "savings_report_agent": {
+      "agent_id": "699aa72d475732710b060bdc",
+      "name": "Savings Report Agent",
+      "type": "independent"
+    }
+  }
+}
